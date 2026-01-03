@@ -1,0 +1,17 @@
+.container{
+    background-color: beige;
+    width: 850px;
+    height: 600px;;
+}
+img{
+    width: 275px;
+    height: 175px;
+}
+.mid{
+  border-style:inset;
+  border-color: crimson;
+}
+.p{
+border-style: groove;
+border-color: cornflowerblue;
+}
